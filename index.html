@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Portfólio — Desenvolvedor Front-end</title>
+<link rel="stylesheet" href="main.css">
+
+<!-- Fontes & Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+<div class="wrap">
+    <!-- HERO -->
+    <div class="hero">
+    <div class="hero-card">
+        <div class="hero-head">
+        <div class="profile">PH</div>
+        <div class="hero-title">
+            <h1>Pedro Henrique Batista</h1>
+            <p>Desenvolvedor Front-end • Fullstack Python (em formação)</p>
+            <div class="hero-meta">
+            <div>📍 Contagem, MG</div>
+            <div>💼 Aberto a oportunidades</div>
+            <div>🕒 Disponibilidade imediata</div>
+            </div>
+        </div>
+        </div>
+
+        <div class="cta-row">
+        <a class="btn btn-primary" href="#projects"><i class="fa-solid fa-code"></i> Ver Projetos</a>
+        <a class="btn btn-ghost" href="#contact"><i class="fa-solid fa-envelope"></i> Contato</a>
+        <a class="btn btn-ghost" href="#" onclick="openInNew('https://github.com/Pedrored122?tab=repositories')"><i class="fa-brands fa-github"></i> GitHub</a>
+        </div>
+
+        <div class="intro">Desenvolvo interfaces responsivas, com foco em acessibilidade e performance. Trabalho com HTML, CSS, SASS, JavaScript e React no front; Python, Flask e Django no back-end.</div>
+    </div>
+
+    <aside class="hero-side">
+        <div class="photo-placeholder img-perf">
+            <img src="imagens/perfil.enc" alt="">
+        </div>
+        <h3>Resumo</h3>
+        <p>Sou desenvolvedor com foco em criar soluções modernas, responsivas e de alta performance, unindo design e funcionalidade para proporcionar experiências digitais envolventes. Tenho domínio em tecnologias de front-end como HTML, CSS, JavaScript e React, e estou em formação como desenvolvedor Fullstack Python, ampliando minhas competências em back-end, bancos de dados e integração de sistemas.
+        Busco constantemente evoluir tecnicamente e contribuir para projetos que valorizem inovação, eficiência e qualidade no código.</p>
+    </aside>
+    </div>
+
+    <!-- MAIN GRID -->
+    <div class="main-grid">
+    <!-- LEFT / Projects + Skills -->
+    <div>
+        <section class="projects">
+        <div class="section-title">
+            <h2>Projetos em destaque</h2>
+            <div style="font-size:0.9rem;color:#9ff3ef">3 projetos prontos • atualizável</div>
+        </div>
+
+        <div class="project-list">
+            <article class="project-card">
+            <div class="proj-thumb">
+                <img src="imagens/image.png" alt="Projeto online" />
+            </div>
+            <div class="proj-body">
+                <h3>Landing Page de Restaurante</h3>
+                <p>Site atraente para clientes se informarem e visitarem</p>
+                <a href="https://projeto-restaurante-green.vercel.app">Veja o site completo AQUI</a>
+            </div>
+            </article>
+
+            <article class="project-card">
+            <div class="proj-thumb">
+                <img src="imagens/Goog.png" alt="">
+            </div>
+            <div class="proj-body">
+                <h3>Landing Page Google Glass</h3>
+                <p>Página informativa sobre o uso de um produto</p>
+                <a href="https://google-glass-tau.vercel.app">Veja o site completo AQUI</a>
+            </div>
+            </article>
+
+            <article class="project-card">
+            <div class="proj-thumb">
+                <img src="imagens/school.png" alt="">
+            </div>
+            <div class="proj-body">
+                <h3>Landing Page Escola Profissionalizante</h3>
+                <p>Página informativa sobre os cursos e estruturas de uma escola</p>
+                <a href="https://projeto-landing-page-self.vercel.app/#fale-conosco">Veja o site completo AQUI</a>
+            </div>
+            </article>
+
+            <article class="project-card">
+            <div class="proj-thumb">
+                <img src="imagens/sport.png" alt="">
+            </div>
+            <div class="proj-body">
+                <h3>E-shop de Produtos Esportivos</h3>
+                <p>Página inicial para um mercado digital de materiais esportivos</p>
+                <a href="https://meta-sports.vercel.app">Veja o site completo AQUI</a>
+            </div>
+            </article>
+        </div>
+
+        <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap">
+            <a class="btn btn-primary" href="#projects">Ver todos os projetos</a>
+            <a class="btn btn-ghost" href="#" onclick="openInNew('https://github.com/Pedrored122?tab=repositories')">Acessar repositório</a>
+        </div>
+
+        <div style="margin-top:18px">
+            <h3 style="color:var(--accent);margin-bottom:10px">Habilidades Técnicas</h3>
+            <div class="skills">
+            <div class="skill">HTML5</div>
+            <div class="skill">CSS3 / SASS</div>
+            <div class="skill">JavaScript (ES6+)</div>
+            <div class="skill">React (Básico)</div>
+            <div class="skill">Django</div>
+            <div class="skill">Flask</div>
+            <div class="skill">REST APIs</div>
+            <div class="skill">Git / GitHub</div>
+            </div>
+        </div>
+        </section>
+    </div>
+
+    <!-- RIGHT / Side column -->
+    <aside class="side-column">
+        <div class="card-side">
+        <h3 style="color:var(--accent);margin:0 0 8px 0">Reconhecimentos</h3>
+        <div class="rec-list">
+            <div class="rec-item"><div class="rec-badge">D</div><div><strong>Cert. Fullstack Python</strong><div style="color:#cfeee9;font-size:0.9rem">Curso completo — EBAC</div></div></div>
+            <div class="rec-item"><div class="rec-badge">EN</div><div><strong>Inglês Avançado</strong><div style="color:#cfeee9;font-size:0.9rem">Comunicação técnica</div></div></div>
+        </div>
+        </div>
+
+        <div class="card-side contact-mini">
+        <h3 style="color:var(--accent);margin-bottom:10px">Contato</h3>
+        <p>Email: <a href="mailto:seu@email.com">pedrohbatista21@gmail.com</a></p>
+        <p>LinkedIn: <a href="#" onclick="openInNew('https://www.linkedin.com/in/pedro-henrique-batista-20b541239')">linkedin.com/in/pedro-henrique-batista-20b541239</a></p>
+        <p>GitHub: <a href="#" onclick="openInNew('https://github.com/Pedrored122?tab=repositories')">github.com/Pedrored122?tab=repositories</a></p>
+        </div>
+
+    </aside>
+    </div>
+
+    <div class="footer">© 2025 Pedro Henrique — Desenvolvedor Front-end • Todos os direitos reservados</div>
+</div>
+
+<script>
+function openInNew(url){
+    window.open(url, "_blank", "noopener");
+}
+
+document.addEventListener("DOMContentLoaded", function() {
+    document.querySelectorAll('a[href^="http"]').forEach(link => {
+        link.setAttribute('target', '_blank');
+        link.setAttribute('rel', 'noopener noreferrer');
+    });
+});
+</script>
+
+
+</script>
+</body>
+</html>

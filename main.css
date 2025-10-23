@@ -1,0 +1,359 @@
+/* =========================================================
+   🌐 PORTFÓLIO FULLSTACK — CSS REVISADO E OTIMIZADO
+   ========================================================= */
+
+/* 🎨 VARIÁVEIS GLOBAIS */
+:root {
+  --bg-1: #0f1724;
+  --teal-1: #0ea5a0;
+  --teal-2: #073b3a;
+  --card-bg: #072f2e;
+  --muted: #9ff3ef;
+  --accent: #60a5fa;
+  --glass: rgba(255, 255, 255, 0.04);
+  --max-width: 1200px;
+  --radius: 14px;
+}
+
+/* =========================================================
+   🔧 REGRAS GERAIS
+   ========================================================= */
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg, #071017 0%, #0f1724 100%);
+  color: #e6fff8;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.wrap {
+  width: 100%;
+  max-width: var(--max-width);
+}
+
+/* =========================================================
+   🧑‍💻 SEÇÃO HERO (CABEÇALHO / PERFIL)
+   ========================================================= */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 28px;
+  align-items: start;
+  margin-bottom: 0 !important; /* 🔧 Remove o espaço abaixo da seção hero */
+}
+
+.hero-card {
+  background: linear-gradient(180deg, var(--card-bg), #031616);
+  border-radius: var(--radius);
+  padding: 32px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+.hero-head {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+.profile {
+  width: 96px;
+  height: 96px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--teal-1), #0bb5a8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 20px;
+  color: #021b1a;
+}
+
+.hero-title h1 {
+  font-size: 1.8rem;
+  margin: 0 0 6px 0;
+  color: #e6fffb;
+}
+
+.hero-title p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.hero-meta {
+  margin-top: 20px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  color: #9ff3ef;
+  font-size: 0.95rem;
+}
+
+/* Botões */
+.cta-row {
+  margin-top: 20px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, var(--teal-1), #06bbae);
+  color: #021b1a;
+  box-shadow: 0 8px 20px rgba(6, 187, 174, 0.12);
+}
+.btn-primary:hover { transform: scale(1.05); }
+
+.btn-ghost {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: var(--muted);
+  background: transparent;
+}
+.btn-ghost:hover { background: rgba(255, 255, 255, 0.05); }
+
+.img-perf img {
+    height: 100%;
+    width: 50%;
+}
+
+/* =========================================================
+   💬 SEÇÃO "SOBRE MIM" (RESUMO)
+   ========================================================= */
+.intro {
+  margin-top: 18px;
+  margin-bottom: 0 !important; /* 🔧 Elimina espaço inferior */
+  padding: 14px 16px 16px 16px;
+  background: var(--glass);
+  border-radius: 12px;
+  color: #dffcf9;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  border-bottom-left-radius: 0;   /* 🔧 Une visualmente com a seção de projetos */
+  border-bottom-right-radius: 0;
+}
+
+/* =========================================================
+   🖼️ SEÇÃO LATERAL (FOTO / RESUMO PESSOAL)
+   ========================================================= */
+.hero-side {
+  background: linear-gradient(180deg, #072f2e, #021b1a);
+  padding: 22px;
+  border-radius: var(--radius);
+}
+
+/* --- Ajuste específico para o texto da coluna lateral --- */
+.hero-side p {
+  /* JUSTIFICAR de forma mais natural */
+  text-align: justify;
+  text-justify: inter-word;
+
+  /* última linha alinhada à esquerda para evitar "buracos" */
+  text-align-last: left;
+
+  /* reduz pequenas quebras excessivas (0 é um bom ponto de partida) */
+  word-spacing: 0px;
+
+  /* habilita hifenização automática em pt-BR (ajuda muito em colunas estreitas) */
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  -ms-hyphens: auto;
+
+  line-height: 1.6;
+  font-size: 0.92rem;
+  margin: 0;
+  color: #bdeee6;
+}
+
+/* Se o navegador não suportar hifenização, usa alinhamento à esquerda como fallback
+   em telas muito estreitas (opcional, mas recomendado) */
+@media (max-width: 900px) {
+  .hero-side p {
+    text-align: left;
+    text-justify: auto;
+    hyphens: none;
+  }
+}
+
+.photo-placeholder {
+  width: 100%;
+  height: 160px;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #021b1a, #073b3a);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #9ff3ef;
+  font-weight: 700;
+  margin-bottom: 12px;
+  font-size: 1rem;
+}
+
+.hero-side h3 { margin: 0; color: var(--muted); font-size: 1rem; }
+.hero-side p { margin-top: 8px; color: #bdeee6; font-size: 0.9rem; line-height: 1.5; }
+
+/* =========================================================
+   🧩 GRID PRINCIPAL
+   ========================================================= */
+.main-grid {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 16px !important; /* 🔧 Reduz espaçamento entre seções */
+  margin-top: 10px !important; /* 🔧 Aproxima a seção de projetos */
+}
+
+/* =========================================================
+   🚀 SEÇÃO DE PROJETOS
+   ========================================================= */
+.projects {
+  background: linear-gradient(180deg, #071f1e, #041414);
+  border-radius: 12px;
+  padding: 22px;
+  border-top-left-radius: 0;   /* 🔧 Une visualmente com o resumo */
+  border-top-right-radius: 0;
+}
+
+.section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 18px;
+}
+
+.section-title h2 {
+  margin: 0;
+  font-size: 1.15rem;
+  color: var(--accent);
+}
+
+.project-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px;
+}
+
+.project-card {
+  background: linear-gradient(180deg, #052b2a, #072f2e);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.proj-thumb {
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+}
+.proj-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+.project-card:hover .proj-thumb img { transform: scale(1.08); }
+
+.proj-body { padding: 14px 16px; }
+.proj-body h3 { margin: 0; font-size: 1.05rem; color: #e6fffb; }
+.proj-body p { margin: 6px 0; font-size: 0.9rem; color: #cfeee9; }
+
+.project-card a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+.project-card a:hover { text-decoration: underline; }
+
+/* =========================================================
+   🧠 HABILIDADES
+   ========================================================= */
+.skills {
+  margin-top: 18px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.skill {
+  background: linear-gradient(180deg, #0ea5a0, #078f86);
+  color: #021b1a;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* =========================================================
+   🏅 LATERAL DIREITA — RECONHECIMENTOS / CONTATO
+   ========================================================= */
+.side-column {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.card-side {
+  background: linear-gradient(180deg, #071e1d, #021515);
+  padding: 18px;
+  border-radius: 12px;
+}
+
+.rec-list { display: flex; flex-direction: column; gap: 10px; }
+.rec-item { display: flex; gap: 12px; align-items: center; }
+.rec-badge {
+  width: 44px; height: 44px; border-radius: 10px;
+  background: #ffdd57; display: flex;
+  align-items: center; justify-content: center;
+  color: #072f2e; font-weight: 700;
+}
+
+.contact-mini p { margin: 0; color: #cfeee9; font-size: 0.95rem; padding: 5px; }
+.contact-mini a {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 600;
+}
+.contact-mini a:hover { color: #fff; }
+
+/* =========================================================
+   ⚙️ RODAPÉ
+   ========================================================= */
+.footer {
+  margin-top: 24px;
+  text-align: center;
+  color: #9fbfb6;
+  font-size: 0.9rem;
+}
+
+/* =========================================================
+   📱 RESPONSIVIDADE
+   ========================================================= */
+@media (max-width: 1000px) {
+  .hero { grid-template-columns: 1fr; }
+  .main-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+  body { padding: 20px; }
+  .profile { width: 72px; height: 72px; }
+  .project-card { flex-direction: column; }
+  .proj-thumb { height: 200px; }
+}
